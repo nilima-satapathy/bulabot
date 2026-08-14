@@ -1,0 +1,21 @@
+schema: spec-driven
+
+context: |
+  Product: TravelBot — couple weekend planner Telegram bot.
+  Stack: Python 3.11+, python-telegram-bot, SQLite, OpenAI-compatible multimodal LLM.
+  Users: exactly two partners in a household (MVP).
+  Privacy: single-tenant, secrets via env, no committed tokens.
+  QA: Pytest for unit/dialogue; golden fixtures for extraction; Promptfoo/DeepEval for plan quality.
+  Prefer SpaceXAI / OpenAI-compatible LLM wiring over hardcoding a single vendor.
+  Specs live under openspec/; implement against change tasks.
+
+rules:
+  proposal:
+    - Include non-goals and couple-specific risks
+  design:
+    - Prefer architecture diagrams and explicit decisions with alternatives
+  tasks:
+    - Checkbox format - [ ] N.M only
+    - Include tests and a dogfood checklist before claiming done
+  specs:
+    - SHALL/MUST normative language; every requirement needs #### Scenario
