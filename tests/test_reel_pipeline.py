@@ -12,8 +12,6 @@ from reel_pipeline import process_reel_to_md, read_md, write_reel_markdown, Fram
 
 def _make_tiny_mp4(path: Path) -> None:
     """Create a short test video with ffmpeg if available."""
-    ffmpeg = subprocess.run(["where", "ffmpeg"], capture_output=True, text=True)
-    # Use full path discovery via reel_pipeline
     from reel_pipeline import _which
 
     bin_ffmpeg = _which("ffmpeg")
